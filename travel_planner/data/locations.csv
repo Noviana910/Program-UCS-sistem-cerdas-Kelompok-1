@@ -1,0 +1,25 @@
+id,nama,tipe,x_km,y_km,harga_per_malam
+D01,Taman Laut Koral,destinasi,3,15,0
+D02,Kampung Batik,destinasi,9,12,0
+D03,Observatorium Bintang,destinasi,19,16,0
+D04,Pasar Seni Pelangi,destinasi,6,9,0
+D05,Museum Maritim,destinasi,2,10,0
+D06,Kebun Raya Lestari,destinasi,14,14,0
+D07,Pantai Pasir Emas,destinasi,1,5,0
+D08,Air Terjun Bidadari,destinasi,17,10,0
+D09,Candi Sari Wangi,destinasi,11,8,0
+D10,Benteng Lawas,destinasi,8,3,0
+D11,Danau Cermin,destinasi,15,5,0
+D12,Kota Tua,destinasi,10,15,0
+D13,Taman Satwa Nusantara,destinasi,20,6,0
+D14,Galeri Seni Modern,destinasi,5,13,0
+D15,Sentra Kuliner Malam,destinasi,12,11,0
+D16,Bukit Pelangi,destinasi,19,2,0
+H1,Hotel Melati Asri,hotel,4,7,350000
+H2,Grand Samudra,hotel,2,13,850000
+H3,Batik Inn,hotel,8,10,450000
+H4,Bintang Resort,hotel,18,13,1200000
+H5,Hotel Cendana,hotel,12,6,550000
+H6,Villa Danau,hotel,16,7,750000
+H7,Losmen Pelangi,hotel,9,5,300000
+H8,Pusat Kota Suites,hotel,11,13,600000
